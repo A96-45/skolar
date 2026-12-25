@@ -10,23 +10,13 @@ Whether you are a student keeping up with coursework, a lecturer managing academ
 
 ---
 
-## Download Skolar
+## 📲 Download Skolar
 
-**Available for Android.**
+[![Download Skolar](https://img.shields.io/badge/Download-Skolar%20for%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/A96-45/skoooola/releases/latest)
 
-[**Download the latest Skolar APK**](https://github.com/A96-45/skoooola/releases/latest)
+Get the latest version of Skolar for Android.
 
-To download and install Skolar:
-
-1. Open the download link above.
-2. Navigate to the latest release.
-3. Find the **Assets** section.
-4. Download the `.apk` installation file.
-5. Open the downloaded file on your Android device and follow the installation instructions.
-
-Always download the application from the official Skolar releases page to obtain the latest available version.
-
----
+Visit the releases page to download the latest APK.
 
 ## Table of Contents
 
