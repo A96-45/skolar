@@ -12,11 +12,20 @@ Whether you are a student keeping up with coursework, a lecturer managing academ
 
 ## 📲 Download Skolar
 
-[![Download Skolar](https://img.shields.io/badge/Download-Skolar%20for%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/A96-45/skoooola/releases/latest)
+[![Download Skolar](https://img.shields.io/badge/Download-Skolar%20for%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/A96-45/skolar/releases/latest)
 
 Get the latest version of Skolar for Android.
 
 Visit the releases page to download the latest APK.
+
+
+## 📲 Download Skolar
+
+[![Download Skolar](https://img.shields.io/badge/Download-Skolar%20for%20Android-brightgreen?style=for-the-badge&logo=android)](https://github.com/A96-45/skolar/releases/latest)
+
+Download the latest version of Skolar for Android.
+
+[View all releases](https://github.com/A96-45/skolar/releases)
 
 ## Table of Contents
 
