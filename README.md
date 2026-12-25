@@ -255,7 +255,7 @@ These features are intended to make it easier to stay organized throughout the a
 
 Getting started with Skolar is straightforward.
 
-1. Download the latest Android installation file from the [official releases page](https://github.com/A96-45/skoooola/releases/latest).
+1. Download the latest Android installation file from the [official releases page](https://github.com/A96-45/skolar/releases/latest).
 2. Install the application on your Android device.
 3. Open Skolar.
 4. Follow the available account registration or sign-in process.
@@ -273,7 +273,7 @@ Access to certain features depends on the user's role and the academic informati
 
 For the latest version, updates, and installation files, visit:
 
-[Skolar – GitHub Releases](https://github.com/A96-45/skoooola/releases/latest)
+[Skolar – GitHub Releases](https://github.com/A96-45/skolar/releases/latest)
 
 ---
 
